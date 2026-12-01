@@ -1,4 +1,4 @@
-# 🩺 End-to-End MedAI Assistant
+# MedAI Assistant
 
 An end-to-end Medical AI Assistant that integrates Clinical NLP, Machine Learning, Retrieval-Augmented Generation (RAG), and Llama 3.2 to analyze patient symptoms, predict disease risk, and generate AI-powered medical explanations.
 
